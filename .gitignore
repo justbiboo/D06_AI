@@ -8,6 +8,15 @@
 *.d
 *.a.~
 
+# Build output under project/ (explicit)
+tc_ble_single_sdk/project/**/*.o
+tc_ble_single_sdk/project/**/*.elf
+tc_ble_single_sdk/project/**/*.bin
+tc_ble_single_sdk/project/**/*.lst
+tc_ble_single_sdk/project/**/*.map
+tc_ble_single_sdk/project/**/*.hex
+tc_ble_single_sdk/project/**/*.d
+
 # Eclipse workspace metadata
 .metadata/
 .settings/
