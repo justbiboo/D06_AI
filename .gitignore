@@ -17,6 +17,12 @@ tc_ble_single_sdk/project/**/*.map
 tc_ble_single_sdk/project/**/*.hex
 tc_ble_single_sdk/project/**/*.d
 
+# Eclipse CDT generated make scripts (regenerated on every build)
+tc_ble_single_sdk/project/**/makefile
+tc_ble_single_sdk/project/**/objects.mk
+tc_ble_single_sdk/project/**/sources.mk
+tc_ble_single_sdk/project/**/subdir.mk
+
 # Eclipse workspace metadata
 .metadata/
 .settings/
@@ -26,12 +32,18 @@ tc_ble_single_sdk/project/**/*.d
 .patch/
 user_files/
 
+# Qoder personal skill copies & summary staging (kept local, not pushed)
+.qoder/
+.tmp_summary/
+.tmp_agent/
+
 # Temporary / log / backup files
 *.tmp
 *.temp
 *.log
 *.bak
 *~
+~$*
 *.exe
 *.out
 *.err
