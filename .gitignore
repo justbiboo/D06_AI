@@ -1,0 +1,32 @@
+# Telink Eclipse build artifacts
+*.o
+*.elf
+*.bin
+*.lst
+*.map
+*.hex
+*.d
+*.a.~
+
+# Eclipse workspace metadata
+.metadata/
+.settings/
+
+# IDE / tool temp dirs
+.vscode/
+.patch/
+user_files/
+
+# Temporary / log / backup files
+*.tmp
+*.temp
+*.log
+*.bak
+*~
+*.exe
+*.out
+*.err
+
+# OS files
+Thumbs.db
+.DS_Store
